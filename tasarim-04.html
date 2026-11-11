@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Özdemir Perde | Çorum Perde – Kaliteyi Evinize Taşıyoruz</title>
+<meta name="description" content="Özdemir Perde: Çorum'da keten fon, tül, plise, zebra, stor ve jalüzi perde. Ölçüye özel üretim, profesyonel montaj, 81 ile kargo.">
+<meta name="keywords" content="Çorum Perde, Özdemir Perde, Keten Fon Perde, Tül Perde, Çelik Zırh Tül, Plise Perde, Zebra Perde, Stor Perde, Jalüzi Perde, Fon Perde, Ölçüye Özel Perde">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+/* 04 · PLİSE — zümrüt yeşili & pirinç, pilili geometri, kaydırmalı ürün şeridi */
+:root{--bg:#0f2a24;--fg:#f1ead9;--muted:#a9bbae;--accent:#d0a660;--on-accent:#0f2a24;--card:#153a32;--line:#f1ead926;--font-h:"DM Serif Display",serif;--font-b:"DM Sans",sans-serif;--radius:16px;--radius-btn:8px;--sky1:#9cc7b9;--sky2:#f3e3bf}
+.hero h1 em{font-style:italic;color:var(--accent)}
+
+.intro{background:none}
+.intro i:first-child{display:block;position:absolute;inset:0;background:repeating-linear-gradient(180deg,#17443a 0,#0a1d19 5vh,#17443a 10vh);transform-origin:top;transition:transform 1.3s cubic-bezier(.7,0,.2,1)}
+.ready .intro{opacity:1;transition:visibility 0s 1.3s}
+.ready .intro i{transform:scaleY(0)}
+.ready .intro img{opacity:0;transform:translateY(-60px);transition:.6s}
+
+.hero{overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff09 0,#0000003d 44px,#ffffff09 88px);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.fan{position:relative;aspect-ratio:1/1.05}
+.fan .fab{position:absolute;left:21%;top:8%;width:58%;aspect-ratio:3/4.2;border:7px solid var(--fg);border-radius:14px;box-shadow:0 30px 50px -20px #000a;transform-origin:50% 120%;transition:transform 1.4s var(--ease) .5s}
+.ready .fan .fab:nth-child(1){transform:rotate(-16deg)}
+.ready .fan .fab:nth-child(3){transform:rotate(16deg)}
+.ready .fan .fab:nth-child(2){transform:translateY(-4%)}
+.fan .fab:nth-child(2){z-index:2}
+
+.sec-why{background:var(--card);--card:#0f2a24}
+.sec-why::before,.sec-gallery::before{content:"";position:absolute;top:-1px;left:0;right:0;height:16px;background:linear-gradient(135deg,var(--zz) 25%,transparent 25%) 0 0/32px 32px,linear-gradient(225deg,var(--zz) 25%,transparent 25%) 0 0/32px 32px}
+.sec-why::before{--zz:#0f2a24}.sec-gallery::before{--zz:#153a32}
+.sec-products .sec-head p::after{content:" Kaydırarak keşfedin →";color:var(--accent);white-space:nowrap}
+.p-grid{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 26px;scrollbar-color:var(--accent) transparent;scrollbar-width:thin}
+.p-card{flex:0 0 min(78vw,330px);scroll-snap-align:start}
+.p-card .fab{aspect-ratio:4/4.4}
+.p-no{font:1.6rem var(--font-h);letter-spacing:0}
+.w-item{border:0;border-left:3px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;background:repeating-linear-gradient(90deg,#ffffff05 0,#0000002e 22px,#ffffff05 44px)}
+.w-item:hover{transform:translateX(6px)}
+.g-item{border-radius:var(--radius)}
+.g-item:nth-child(even){border-radius:80px 16px}
+.about-media{border-radius:50% 50% 16px 16px;border:1px solid var(--line)}
+.c-form{background:var(--card)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.fan{max-width:420px;width:100%;margin:auto}}
+</style>
+</head>
+<body data-design="4">
+<div class="intro"><i></i><i></i><img src="assets/logo.jpg" alt="Özdemir Perde"><span>Özdemir Perde</span></div>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow" data-t="eyebrow" data-a></span>
+      <h1 data-t="title" data-a style="--d:1"></h1>
+      <p class="lead" data-t="lead" data-a style="--d:2"></p>
+      <div class="cta" data-cta data-a style="--d:3"></div>
+    </div>
+    <div class="fan" data-a style="--d:1" aria-hidden="true">
+      <div class="fab fab-plise"><i></i><i></i></div>
+      <div class="fab fab-drape fab-keten"><i></i><i></i></div>
+      <div class="fab fab-zebra"><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<main id="site"></main>
+<script src="assets/site.js"></script>
+<script>
+// Yelpazedeki perdeler sırayla açılıp kapanır
+(() => { const f = [...document.querySelectorAll('.fan .fab')]; let k = 0;
+  setInterval(() => { f[k % 3].classList.toggle('is-open'); k++; }, 1600); })();
+</script>
+</body>
+</html>

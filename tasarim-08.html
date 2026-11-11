@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Özdemir Perde | Çorum Perde – Kaliteyi Evinize Taşıyoruz</title>
+<meta name="description" content="Özdemir Perde: Çorum'da keten fon, tül, plise, zebra, stor ve jalüzi perde. Ölçüye özel üretim, profesyonel montaj, 81 ile kargo.">
+<meta name="keywords" content="Çorum Perde, Özdemir Perde, Keten Fon Perde, Tül Perde, Çelik Zırh Tül, Plise Perde, Zebra Perde, Stor Perde, Jalüzi Perde, Fon Perde, Ölçüye Özel Perde">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+/* 08 · JALÜZİ — gece mavisi & gün batımı; fareyle açılıp kapanan jalüzi */
+:root{--bg:#0b1220;--fg:#e6ecf5;--muted:#93a1b8;--accent:#f2b45c;--on-accent:#0b1220;--card:#111b2e;--line:#e6ecf521;--font-h:"Space Grotesk",sans-serif;--font-b:"Inter",sans-serif;--radius:14px;--radius-btn:8px;--sky1:#f39a52;--sky2:#fde4ad;--frame:#0b122080}
+body::before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(-22deg,#f2b45c09 0 46px,transparent 46px 130px);pointer-events:none;z-index:0}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.eyebrow::before{content:"";display:inline-block;width:34px;height:1px;background:var(--accent);vertical-align:middle;margin-right:12px}
+
+.intro{background:none}
+.intro i:first-child{display:block;position:absolute;inset:0;--o:100%;background:linear-gradient(#0b1220 var(--o),transparent var(--o)) 0 0/100% 9vh;transition:--o 1.3s cubic-bezier(.6,0,.2,1)}
+.ready .intro{opacity:1;transition:visibility 0s 1.3s}
+.ready .intro i:first-child{--o:0%}
+.ready .intro img{opacity:0;transition:.5s}
+
+.hero{overflow:hidden}
+.sunset{position:absolute;inset:0;background:radial-gradient(circle at 72% 62%,#fff0c2 0,#ffc66b 9%,#f08a4b 24%,#8b3f5c 46%,#2a1f45 68%,#0b1220 92%)}
+.slats{position:absolute;inset:0;--o:calc(40% + var(--my,.5)*52%);background:linear-gradient(#0b1220 var(--o),transparent var(--o)) 0 0/100% 6.25vh;transition:--o .5s ease-out}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1220 30%,#0b1220e6 52%,transparent 86%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-text{max-width:640px}
+.hint{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:10px}
+.hint::before{content:"↕";display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--accent);border-radius:50%;color:var(--accent);animation:nudge 1.6s ease-in-out infinite alternate}
+@keyframes nudge{to{transform:translateY(5px)}}
+
+.sec{z-index:1}
+.sec-head{border-left:2px solid var(--accent);padding-left:22px}
+.p-grid{grid-template-columns:repeat(4,1fr)}
+.p-card:nth-child(1),.p-card:nth-child(6),.p-card:nth-child(7),.p-card:nth-child(8){grid-column:span 2}
+.p-card .fab{aspect-ratio:auto;height:210px}
+.p-card:hover{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 24px 70px -24px #f2b45c66}
+.p-no{font-family:var(--font-h)}
+.stat b{font-weight:700}
+.w-item{background:linear-gradient(var(--card),var(--card)) padding-box,repeating-linear-gradient(180deg,#ffffff07 0 2px,transparent 2px 12px);position:relative;overflow:hidden}
+.w-item::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.w-item:hover::after{transform:scaleX(1)}
+.g-item{border:1px solid var(--line)}
+.about-media{border:1px solid var(--line)}
+.about-media img{mix-blend-mode:screen}
+.foot{position:relative;z-index:1}
+@media(max-width:1000px){.p-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.hero::after{background:linear-gradient(180deg,#0b1220e6 55%,#0b122080)}.hint{display:none}}
+@media(max-width:560px){.p-grid{grid-template-columns:1fr}.p-card:nth-child(n){grid-column:auto}}
+</style>
+</head>
+<body data-design="8">
+<div class="intro"><i></i><i></i><img src="assets/logo.jpg" alt="Özdemir Perde"><span>Özdemir Perde</span></div>
+
+<section class="hero" id="top">
+  <div class="sunset" aria-hidden="true"></div><div class="slats" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow" data-t="eyebrow" data-a></span>
+      <h1 data-t="title" data-a style="--d:1"></h1>
+      <p class="lead" data-t="lead" data-a style="--d:2"></p>
+      <div class="cta" data-cta data-a style="--d:3"></div>
+      <span class="hint" data-a style="--d:4">Fareyi yukarı-aşağı hareket ettirin, jalüzi açılıp kapansın.</span>
+    </div>
+  </div>
+</section>
+
+<main id="site"></main>
+<script src="assets/site.js"></script>
+</body>
+</html>
