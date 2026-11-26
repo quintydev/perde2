@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Özdemir Perde — 5 Arayüz Tasarımı</title>
+<link rel="icon" href="assets/logo.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 50% -10%,#5a0a1655,transparent),#080405;color:#f6e9ea;font:16px/1.6 system-ui,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+header{text-align:center;padding:52px 20px 28px;display:grid;justify-items:center;gap:10px}
+header img{width:120px;border-radius:50%}
+h1{font:500 clamp(1.8rem,4vw,2.6rem)/1.1 Georgia,serif;margin:0;color:#ff6b7a}
+header p{margin:0;color:#b39a9d;max-width:62ch}
+main{width:min(1500px,100% - 32px);margin:0 auto 80px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(420px,100%),1fr));gap:22px}
+.card{background:#140a0c;border:1px solid #d7263d33;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,border-color .4s,box-shadow .4s;opacity:0;animation:in .7s forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1}}
+.card:hover{transform:translateY(-6px);border-color:#d7263d;box-shadow:0 30px 60px -30px #d7263d88}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#000}
+.thumb iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.33));pointer-events:none}
+.info{padding:16px 18px 18px;display:grid;gap:4px}
+.info b{font:500 1.15rem Georgia,serif}
+.info span{color:#b39a9d;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/logo.jpg" alt="Özdemir Perde">
+  <h1>5 Arayüz Tasarımı</h1>
+  <p>Aynı içerik ve özgün bölümler; kırmızı ve siyah tonlarında beş farklı arayüz stili. Açmak için bir tasarıma tıklayın.</p>
+</header>
+<main>
+  <a class="card" href="ui-1-luks.html" style="--i:0">
+    <div class="thumb"><iframe src="ui-1-luks.html?intro=0" loading="lazy" tabindex="-1" title="Lüks önizleme"></iframe></div>
+    <div class="info"><b>1 · Lüks</b><span>Kadife kırmızı, siyah ve krom; klasik serif başlıklar.</span></div>
+  </a>
+  <a class="card" href="ui-2-cam.html" style="--i:1">
+    <div class="thumb"><iframe src="ui-2-cam.html?intro=0" loading="lazy" tabindex="-1" title="Cam önizleme"></iframe></div>
+    <div class="info"><b>2 · Cam</b><span>Glassmorphism: siyah zemin üzerinde kırmızı ışıklar ve buzlu cam paneller.</span></div>
+  </a>
+  <a class="card" href="ui-3-yumusak.html" style="--i:2">
+    <div class="thumb"><iframe src="ui-3-yumusak.html?intro=0" loading="lazy" tabindex="-1" title="Yumuşak önizleme"></iframe></div>
+    <div class="info"><b>3 · Yumuşak</b><span>Koyu neumorphism: kabartma ve gömme gölgeler, kırmızı vurgu.</span></div>
+  </a>
+  <a class="card" href="ui-4-editoryal.html" style="--i:3">
+    <div class="thumb"><iframe src="ui-4-editoryal.html?intro=0" loading="lazy" tabindex="-1" title="Editoryal önizleme"></iframe></div>
+    <div class="info"><b>4 · Editoryal</b><span>Neo-brutalizm: siyah zemin, kalın çerçeveler, sinyal kırmızısı sert gölgeler.</span></div>
+  </a>
+  <a class="card" href="ui-5-kil.html" style="--i:4">
+    <div class="thumb"><iframe src="ui-5-kil.html?intro=0" loading="lazy" tabindex="-1" title="Kil önizleme"></iframe></div>
+    <div class="info"><b>5 · Kil</b><span>Claymorphism: koyu kırmızı kil, şişkin ve yuvarlak yüzeyler.</span></div>
+  </a>
+</main>
+<script>
+const fit = () => document.querySelectorAll('.thumb').forEach(t => t.style.setProperty('--s', t.clientWidth / 1280));
+addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>

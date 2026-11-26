@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Özdemir Perde | Çorum Perde – Kaliteyi Evinize Taşıyoruz</title>
+<meta name="description" content="Özdemir Perde: Çorum'da keten fon, tül, plise, zebra, stor ve jalüzi perde. Ölçüye özel üretim, profesyonel montaj, 81 ile kargo.">
+<meta name="keywords" content="Çorum Perde, Özdemir Perde, Keten Fon Perde, Tül Perde, Çelik Zırh Tül, Plise Perde, Zebra Perde, Stor Perde, Jalüzi Perde, Fon Perde, Ölçüye Özel Perde">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+/* 06 · ZEBRA — siyah-beyaz bantlar, güçlü tipografi, renk yalnızca üzerine gelince */
+:root{--bg:#fff;--fg:#0b0b0b;--muted:#555;--accent:#0b0b0b;--on-accent:#fff;--card:#fff;--line:#0b0b0b;--gold:#d4a72c;--font-h:"Archivo",sans-serif;--font-b:"Archivo",sans-serif;--radius:0px;--radius-btn:0px}
+h1,h2,h3{font-weight:900;text-transform:uppercase;letter-spacing:-.02em}
+.btn{text-transform:uppercase;letter-spacing:.06em;border-width:2px}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:#0b0b0b;box-shadow:6px 6px 0 #0b0b0b}
+.btn.ghost{background:#fff;color:#0b0b0b}
+.eyebrow{background:#0b0b0b;color:#fff;padding:.4em .9em;letter-spacing:.14em;justify-self:start}
+
+.nav,.nav.scrolled{background:#fff;border-bottom:2px solid #0b0b0b;box-shadow:none}
+.intro{background:none}
+.intro i{display:block;position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.7,0,.2,1)}
+.intro i:first-child{background:repeating-linear-gradient(180deg,#0b0b0b 0 10vh,transparent 10vh 20vh)}
+.intro i:nth-child(2){background:repeating-linear-gradient(180deg,transparent 0 10vh,#fff 10vh 20vh)}
+.ready .intro{opacity:1;transition:visibility 0s 1.2s}
+.ready .intro i:first-child{transform:translateX(-100%)}
+.ready .intro i:nth-child(2){transform:translateX(100%)}
+.ready .intro img{opacity:0;transform:scale(.6);transition:.5s}
+
+.hero{padding-bottom:0;overflow:hidden;align-items:end}
+.bands{position:absolute;inset:0 0 0 46%;background:repeating-linear-gradient(180deg,#0b0b0b 0 9vh,#fff 9vh 18vh);animation:bands 6s linear infinite}
+@keyframes bands{to{background-position:0 18vh}}
+.hero h1{font-size:clamp(2.7rem,10.5vw,9.6rem);line-height:.88;color:#fff;mix-blend-mode:difference;position:relative}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px #fff;display:block}
+.h-box{position:relative;background:#fff;border:2px solid #0b0b0b;padding:clamp(18px,3vw,34px);display:grid;gap:20px;max-width:780px;margin:34px 0 46px;box-shadow:10px 10px 0 #0b0b0b}
+.h-box .lead{color:#222}
+.band{background:#0b0b0b;color:#fff;padding:16px 0;font-weight:900;text-transform:uppercase;font-size:1.3rem;position:relative}
+.band span:nth-child(even){color:var(--gold)}
+
+.sec-head h2{font-size:clamp(1.5rem,6.4vw,5.4rem);overflow-wrap:anywhere}
+.w-item{min-width:0;overflow-wrap:anywhere}
+.fab{filter:grayscale(1) contrast(1.15);transition:filter .5s}
+:hover>.fab{filter:none}
+.p-grid{grid-template-columns:repeat(4,1fr);gap:2px;background:#0b0b0b;border:2px solid #0b0b0b}
+.p-card{border:0;transition:background .3s,color .3s}
+.p-card:hover{transform:none;box-shadow:none;background:#0b0b0b;color:#fff;--muted:#c9c9c9}
+.p-card:hover .p-price,.p-card:hover .p-no{color:var(--gold)}
+.p-no{font-weight:900;font-size:1.4rem;letter-spacing:0}
+.stat b{font-weight:900}
+.w-grid{grid-template-columns:repeat(4,1fr);gap:0;border:2px solid #0b0b0b}
+.w-item{border:0}
+.w-item:nth-child(odd){background:#0b0b0b;color:#fff;--muted:#c9c9c9;--accent:var(--gold)}
+.w-item:hover{transform:none;background:var(--gold);color:#0b0b0b;--muted:#0b0b0b;--accent:#0b0b0b}
+.w-item h3{font-size:1.05rem}
+.g-grid{gap:2px;background:#0b0b0b;border:2px solid #0b0b0b}
+.g-item figcaption{font-weight:900;text-transform:uppercase}
+.sec-about{background:#0b0b0b;color:#fff;--muted:#c9c9c9;--line:#fff}
+.sec-about .eyebrow{background:var(--gold);color:#0b0b0b}
+.c-form,.c-form input,.c-form select,.c-form textarea{border-width:2px}
+.c-form{box-shadow:10px 10px 0 #0b0b0b}
+.foot{border-top-width:2px}
+@media(max-width:1000px){.p-grid,.w-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.w-item:nth-child(odd){background:#fff;color:#0b0b0b;--muted:#555;--accent:#0b0b0b}.w-item:nth-child(4n+1),.w-item:nth-child(4n+4){background:#0b0b0b;color:#fff;--muted:#c9c9c9;--accent:var(--gold)}}
+@media(max-width:560px){.p-grid{grid-template-columns:1fr}.bands{left:60%}}
+</style>
+</head>
+<body data-design="6">
+<div class="intro"><i></i><i></i><img src="assets/logo.jpg" alt="Özdemir Perde"><span>Özdemir Perde</span></div>
+
+<section class="hero" id="top">
+  <div class="bands" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow" data-t="eyebrow" data-a></span>
+    <h1 data-t="title" data-a style="--d:1"></h1>
+    <div class="h-box" data-a style="--d:2"><p class="lead" data-t="lead"></p><div class="cta" data-cta></div></div>
+  </div>
+  <div class="band" data-marquee></div>
+</section>
+
+<main id="site"></main>
+<script src="assets/site.js"></script>
+</body>
+</html>

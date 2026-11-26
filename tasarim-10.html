@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Özdemir Perde | Çorum Perde – Kaliteyi Evinize Taşıyoruz</title>
+<meta name="description" content="Özdemir Perde: Çorum'da keten fon, tül, plise, zebra, stor ve jalüzi perde. Ölçüye özel üretim, profesyonel montaj, 81 ile kargo.">
+<meta name="keywords" content="Çorum Perde, Özdemir Perde, Keten Fon Perde, Tül Perde, Çelik Zırh Tül, Plise Perde, Zebra Perde, Stor Perde, Jalüzi Perde, Fon Perde, Ölçüye Özel Perde">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+/* 10 · MERMER — lüks minimal: beyaz, ince altın çizgiler, dönen mühür */
+:root{--bg:#fbfaf7;--fg:#1a1814;--muted:#7a746b;--accent:#a8873a;--on-accent:#fff;--card:transparent;--line:#1a181424;--font-h:"Bodoni Moda",serif;--font-b:"Jost",sans-serif;--radius:0px;--radius-btn:0px}
+body{font-weight:300;background-image:linear-gradient(115deg,transparent 49.7%,#00000009 49.85%,transparent 50%),linear-gradient(64deg,transparent 30%,#00000007 30.1%,transparent 30.25%);background-size:1100px 900px,1500px 1300px}
+h1,h2,h3{font-weight:400}
+em{font-style:italic;color:var(--accent)}
+.btn{text-transform:uppercase;letter-spacing:.2em;font-size:.74rem;font-weight:500;padding:1.2em 2.2em;background:var(--fg);border-color:var(--fg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);box-shadow:none}
+.btn.ghost{border-color:var(--line)}
+.brand span{text-transform:uppercase;letter-spacing:.22em;font-size:.86rem}
+.nav nav{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem}
+
+.intro{background:none}
+.intro i{display:block;position:absolute;left:0;right:0;height:50%;background:#fbfaf7;transition:transform 1.3s cubic-bezier(.7,0,.2,1) .15s}
+.intro i:first-child{top:0;border-bottom:1px solid var(--accent)}
+.intro i:nth-child(2){bottom:0}
+.ready .intro{opacity:1;transition:visibility 0s 1.5s}
+.ready .intro i:first-child{transform:translateY(-101%)}
+.ready .intro i:nth-child(2){transform:translateY(101%)}
+.ready .intro img{opacity:0;transition:.4s}
+
+.hero{text-align:center;padding:130px 0 90px}
+.hero::before{content:"";position:absolute;inset:22px;border:1px solid var(--accent);opacity:.6;clip-path:inset(0 100% 100% 0);transition:clip-path 2.2s var(--ease) .5s;pointer-events:none}
+.ready .hero::before{clip-path:inset(0)}
+.hero-text{justify-items:center;gap:26px}
+.seal{position:relative;width:190px;aspect-ratio:1;display:grid;place-items:center}
+.seal svg{position:absolute;inset:0;animation:spin 40s linear infinite;fill:var(--accent);font:500 11.5px var(--font-b);letter-spacing:3.2px}
+.seal img{width:66%;border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero h1{font-size:clamp(2.5rem,6.4vw,5.6rem);max-width:13em}
+.rule{width:1px;height:70px;background:var(--accent);transform-origin:top;transform:scaleY(0);transition:transform 1.4s var(--ease) 1.4s}
+.ready .rule{transform:none}
+.hero .lead{max-width:66ch}
+.cta{justify-content:center}
+
+.sec{border-top:1px solid var(--line)}
+.sec>.wrap>*{min-width:0}
+.sec>.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.sec>.wrap>:not(.sec-head){grid-column:2}
+.sec-head{position:sticky;top:110px;align-self:start;margin:0;grid-row:span 3}
+.sec-head h2{font-size:clamp(1.8rem,3vw,2.7rem)}
+.p-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 40px;counter-reset:p}
+@media(max-width:1150px){.p-grid{grid-template-columns:minmax(0,1fr)}}
+.p-card{flex-direction:row;border:0;border-top:1px solid var(--line);padding-top:20px;gap:20px;position:relative;counter-increment:p;overflow:visible}
+.p-card::after{content:"";position:absolute;left:0;top:-1px;width:100%;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+.p-card:hover{transform:none;box-shadow:none}
+.p-card:hover::after{transform:scaleX(1)}
+.p-card .fab{flex:0 0 40%;aspect-ratio:3/4;filter:saturate(.55);transition:filter .6s}
+.p-card:hover .fab{filter:none}
+.p-body{padding:0}
+.p-no{font-size:0}
+.p-no::before{content:counter(p,upper-roman);font:italic 1.1rem var(--font-h);letter-spacing:.06em}
+.p-body h3{font-size:1.5rem}
+.p-price{font-weight:400;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem}
+.p-link{font-weight:400}
+.stat b{font-weight:400}
+.w-grid{grid-template-columns:repeat(2,1fr);gap:0 40px}
+.w-item{border:0;border-top:1px solid var(--line);padding:22px 0;grid-template-columns:40px 1fr;column-gap:18px}
+.w-item h3,.w-item p{grid-column:2}
+.w-ico{grid-row:span 2;width:34px;height:34px}
+.w-ico svg{stroke-width:1}
+.w-item:hover{transform:translateX(8px)}
+.g-grid{gap:6px;grid-auto-rows:190px}
+.g-item figcaption{font:italic 1.05rem var(--font-h)}
+.about{grid-template-columns:200px 1fr}
+.about-media{border-radius:50%}
+.c-form{padding:0;border:0}
+.c-form input,.c-form select,.c-form textarea{border:0;border-bottom:1px solid var(--line);padding-inline:0}
+.foot-brand strong{text-transform:uppercase;letter-spacing:.2em;font-size:1.05rem}
+@media(max-width:900px){.sec>.wrap{grid-template-columns:minmax(0,1fr)}.sec>.wrap>:not(.sec-head){grid-column:1}.sec-head{position:static;margin-bottom:34px}.w-grid,.about{grid-template-columns:minmax(0,1fr)}.hero::before{inset:10px}}
+@media(max-width:480px){.p-card{flex-direction:column}.p-card .fab{flex:none;aspect-ratio:4/3}}
+</style>
+</head>
+<body data-design="10">
+<div class="intro"><i></i><i></i><img src="assets/logo.jpg" alt="Özdemir Perde"><span>Özdemir Perde</span></div>
+
+<section class="hero" id="top">
+  <div class="wrap hero-text">
+    <div class="seal" data-a>
+      <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="halka" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs><text><textPath href="#halka">KALİTEYİ EVİNİZE TAŞIYORUZ · ÖZDEMİR PERDE · ÇORUM ·</textPath></text></svg>
+      <img src="assets/logo.jpg" alt="Özdemir Perde">
+    </div>
+    <span class="eyebrow" data-t="eyebrow" data-a style="--d:1"></span>
+    <h1 data-t="title" data-a style="--d:2"></h1>
+    <div class="rule"></div>
+    <p class="lead" data-t="lead" data-a style="--d:4"></p>
+    <div class="cta" data-cta data-a style="--d:5"></div>
+  </div>
+</section>
+
+<main id="site"></main>
+<script src="assets/site.js"></script>
+</body>
+</html>
